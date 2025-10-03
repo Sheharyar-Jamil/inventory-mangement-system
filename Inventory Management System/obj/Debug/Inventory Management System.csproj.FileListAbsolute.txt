@@ -1,0 +1,8 @@
+C:\Users\sheha\OneDrive\Desktop\Work\Work\Work\C# Stuff\Projects\Inventory Management System\Inventory Management System\bin\Debug\Inventory Management System.exe
+C:\Users\sheha\OneDrive\Desktop\Work\Work\Work\C# Stuff\Projects\Inventory Management System\Inventory Management System\bin\Debug\Inventory Management System.exe.config
+C:\Users\sheha\OneDrive\Desktop\Work\Work\Work\C# Stuff\Projects\Inventory Management System\Inventory Management System\bin\Debug\Inventory Management System.pdb
+C:\Users\sheha\OneDrive\Desktop\Work\Work\Work\C# Stuff\Projects\Inventory Management System\Inventory Management System\obj\Debug\Inventory Management System.csproj.AssemblyReference.cache
+C:\Users\sheha\OneDrive\Desktop\Work\Work\Work\C# Stuff\Projects\Inventory Management System\Inventory Management System\obj\Debug\Inventory Management System.exe.config
+C:\Users\sheha\OneDrive\Desktop\Work\Work\Work\C# Stuff\Projects\Inventory Management System\Inventory Management System\obj\Debug\Inventory Management System.csproj.CoreCompileInputs.cache
+C:\Users\sheha\OneDrive\Desktop\Work\Work\Work\C# Stuff\Projects\Inventory Management System\Inventory Management System\obj\Debug\Inventory Management System.exe
+C:\Users\sheha\OneDrive\Desktop\Work\Work\Work\C# Stuff\Projects\Inventory Management System\Inventory Management System\obj\Debug\Inventory Management System.pdb
